@@ -28,6 +28,7 @@ enum {
   PROP_CAN_DTMF,
   PROP_ACTIVE_TIME,
   PROP_INBOUND,
+  PROP_CALL_TYPE,
   PROP_LAST_PROP,
 };
 static GParamSpec *props[PROP_LAST_PROP];
@@ -89,6 +90,9 @@ cui_demo_call_get_property (GObject    *object,
     break;
   case PROP_INBOUND:
     g_value_set_boolean (value, self->inbound);
+    break;
+  case PROP_CALL_TYPE:
+    g_value_set_enum (value, CUI_CALL_TYPE_UNKNOWN);
     break;
   default:
     G_OBJECT_WARN_INVALID_PROPERTY_ID (object, prop_id, pspec);
@@ -170,6 +174,9 @@ cui_demo_call_class_init (CuiDemoCallClass *klass)
   g_object_class_override_property (object_class,
                                     PROP_STATE,
                                     "state");
+
+  g_object_class_override_property (object_class, PROP_CALL_TYPE, "call-type");
+
   props[PROP_STATE] =
     g_object_class_find_property (object_class, "state");
 
@@ -250,6 +257,12 @@ cui_demo_call_get_can_dtmf (CuiCall *call)
   g_return_val_if_fail (CUI_IS_DEMO_CALL (call), FALSE);
 
   return CUI_DEMO_CALL (call)->can_dtmf;
+}
+
+static CuiCallType
+cui_demo_call_get_call_type (CuiCall *call)
+{
+  return CUI_CALL_TYPE_UNKNOWN;
 }
 
 
@@ -389,6 +402,7 @@ cui_demo_cui_call_interface_init (CuiCallInterface *iface)
   iface->get_encrypted = cui_demo_call_get_encrypted;
   iface->get_can_dtmf = cui_demo_call_get_can_dtmf;
   iface->get_active_time = cui_demo_call_get_active_time;
+  iface->get_call_type = cui_demo_call_get_call_type;
 
   iface->accept = cui_demo_call_accept;
   iface->hang_up = cui_demo_call_hang_up;

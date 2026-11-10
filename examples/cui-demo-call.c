@@ -6,6 +6,8 @@
  * Author: Guido Günther <agx@sigxcpu.org>
  */
 
+#define G_LOG_DOMAIN "CuiDemoCall"
+
 #include "cui-config.h"
 
 #include "cui-demo-call.h"

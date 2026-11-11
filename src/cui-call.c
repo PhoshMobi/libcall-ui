@@ -214,7 +214,7 @@ cui_call_get_call_type (CuiCall *self)
   g_return_val_if_fail (CUI_IS_CALL (self), CUI_CALL_TYPE_UNKNOWN);
 
   iface = CUI_CALL_GET_IFACE (self);
-  g_return_val_if_fail (iface->get_state, CUI_CALL_TYPE_UNKNOWN);
+  g_return_val_if_fail (iface->get_call_type, CUI_CALL_TYPE_UNKNOWN);
 
   return iface->get_call_type (self);
 }

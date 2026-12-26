@@ -1,0 +1,58 @@
+# Azerbaijani translation for libcall-ui.
+# Copyright (C) 2026 libcall-ui's COPYRIGHT HOLDER
+# This file is distributed under the same license as the libcall-ui package.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libcall-ui main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/Phosh/libcall-ui/issues/\n"
+"POT-Creation-Date: 2026-11-10 15:20+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/cui-call.c:336
+msgid "Call active"
+msgstr "Zəng aktivdir"
+
+#: src/cui-call.c:338
+msgid "Call held"
+msgstr "Zəng gözlədilir"
+
+#: src/cui-call.c:340
+msgid "Calling…"
+msgstr "Zəng edilir…"
+
+#: src/cui-call.c:342
+msgid "Incoming call"
+msgstr "Gələn zəng"
+
+#: src/cui-call.c:344
+msgid "Call ended"
+msgstr "Zəng bitdi"
+
+#: src/cui-call.c:347 src/cui-call.c:367 src/cui-call-display.c:288
+msgid "Unknown"
+msgstr "Naməlum"
+
+#: src/cui-call.c:362
+msgid "Cellular"
+msgstr "Mobil"
+
+#: src/cui-call.c:364
+msgid "SIP Voice"
+msgstr "SIP səs"
+
+#: src/cui-call-display.c:91
+msgid "Accepting call…"
+msgstr "Zəng qəbul edilir…"
+
+#: src/cui-call-display.c:106
+msgid "Hanging up…"
+msgstr "Zəng sonlandırılır…"
